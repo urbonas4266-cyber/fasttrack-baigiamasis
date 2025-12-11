@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sticky notes</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <header class="top">
+        <h1 class="logo">Notes</h1>
+      </header>
+
+      <main class="app">
+        <form id="note-form" class="note-form collapsed">
+          <input
+            type="text"
+            id="note-title"
+            class="note-title-input"
+            placeholder="Title"
+          />
+          <textarea
+            id="note-text"
+            class="note-text-input"
+            placeholder="Take a note..."
+            rows="3"
+          ></textarea>
+
+          <div class="note-actions">
+            <button type="button" id="cancel-btn" class="btn btn-secondary">
+              Cancel
+            </button>
+            <button type="submit" class="btn btn-primary">Add sticky!</button>
+          </div>
+        </form>
+
+        <section id="notes-container" class="notes-grid"></section>
+      </main>
+    </div>
+  </body>
+</html>

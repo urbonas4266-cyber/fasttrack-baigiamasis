@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kortų žaidimas</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="game-wrapper">
+      <header class="top-bar">
+        <h1>Kortų žaidimas</h1>
+
+        <div class="stats">
+          <div class="stat">
+            <span>Ejimai:</span>
+            <span id="moves">0</span>
+          </div>
+          <div class="stat">
+            <span>Rastos poros:</span>
+            <span id="matches">0</span>
+          </div>
+          <button id="restart">Perkrauti</button>
+        </div>
+      </header>
+      <main>
+        <div id="game-board" class="game-board"></div>
+      </main>
+    </div>
+  </body>
+</html>

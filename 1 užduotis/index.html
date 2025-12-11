@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="app">
+      <h1 class="title">Generatorius</h1>
+
+      <div class="controls">
+        <label class="row">
+          <span>Password Length:</span>
+          <input
+            id="length"
+            type="number"
+            min="4"
+            max="64"
+            value="30"
+            class="number-input"
+          />
+        </label>
+
+        <label class="row">
+          <span>Include Uppercase Letters:</span>
+          <input id="uppercase" type="checkbox" checked />
+        </label>
+
+        <label class="row">
+          <span>Include Numbers:</span>
+          <input id="numbers" type="checkbox" checked />
+        </label>
+
+        <label class="row">
+          <span>Include Symbols:</span>
+          <input id="symbols" type="checkbox" checked />
+        </label>
+
+        <button id="generate" class="btn main-btn">Generate Password</button>
+      </div>
+
+      <div class="output">
+        <input
+          id="password"
+          type="text"
+          readonly
+          placeholder="Generated password will appear here..."
+        />
+        <button id="copy" class="btn copy-btn">Copy</button>
+      </div>
+
+      <p class="hint">Mažosios raidės visada naudojamos</p>
+    </div>
+  </body>
+</html>
